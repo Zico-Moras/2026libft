@@ -21,7 +21,7 @@ void	*ft_memcpy(void *dest, const void *src, size_t n)
 	p1 = (unsigned char *)dest;
 	p2 = (unsigned char *)src;
 	i = 0;
-	if (!dest || !src)
+	if (!dest && !src)
 		return (NULL);
 	while (i < n)
 	{

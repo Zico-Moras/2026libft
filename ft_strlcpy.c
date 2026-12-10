@@ -17,8 +17,6 @@ size_t	ft_strlcpy(char *dst, const char *src, size_t size)
 	size_t	i;
 	size_t	len;
 
-	if (!src)
-		return (0);
 	len = 0;
 	i = 0;
 	while (src[len])
