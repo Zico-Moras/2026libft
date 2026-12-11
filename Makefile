@@ -21,6 +21,8 @@ $(NAME): $(OBJS)
 %.o: %.c
 	$(CC) $(CFLAGS) -c $< -o $@
 
+bonus: all
+
 test: $(NAME) main.c
 	$(CC) $(CFLAGS) main.c $(NAME) -lbsd -o test
 
